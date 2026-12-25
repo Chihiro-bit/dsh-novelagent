@@ -1,0 +1,4 @@
+{
+  "title": "NovelAgent Studio",
+  "description": "A native DeepSeek Harness long-form fiction workspace: projects, one-click AI setup, characters, items, worldbuilding, plot arcs, style constraints, AI post-processing skills, story memory, free writing, plot logic chains, chapter reader, and chapter generation. Uses local plugin storage and the current DSH model without an external backend or database."
+}
